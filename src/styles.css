@@ -1,0 +1,17 @@
+/* You can add global styles to this file, and also import other style files */
+*
+{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.fixed-hight
+{
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+}
